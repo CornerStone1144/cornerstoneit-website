@@ -1,0 +1,64 @@
+[07-Jan-2026 18:02:51 Europe/London] PHP Fatal error:  Uncaught Error: Call to undefined function uk_datetime() in /home/customer/www/cornerstone-it.co.uk/public_html/admin/ticket.php:145
+Stack trace:
+#0 {main}
+  thrown in /home/customer/www/cornerstone-it.co.uk/public_html/admin/ticket.php on line 145
+[07-Jan-2026 18:02:56 Europe/London] PHP Fatal error:  Uncaught Error: Call to undefined function uk_datetime() in /home/customer/www/cornerstone-it.co.uk/public_html/admin/ticket.php:145
+Stack trace:
+#0 {main}
+  thrown in /home/customer/www/cornerstone-it.co.uk/public_html/admin/ticket.php on line 145
+[07-Jan-2026 18:03:02 Europe/London] PHP Fatal error:  Uncaught Error: Call to undefined function uk_datetime() in /home/customer/www/cornerstone-it.co.uk/public_html/admin/ticket.php:145
+Stack trace:
+#0 {main}
+  thrown in /home/customer/www/cornerstone-it.co.uk/public_html/admin/ticket.php on line 145
+[07-Jan-2026 18:03:09 Europe/London] PHP Fatal error:  Uncaught Error: Call to undefined function uk_datetime() in /home/customer/www/cornerstone-it.co.uk/public_html/admin/ticket.php:145
+Stack trace:
+#0 {main}
+  thrown in /home/customer/www/cornerstone-it.co.uk/public_html/admin/ticket.php on line 145
+[07-Jan-2026 18:03:28 Europe/London] PHP Fatal error:  Uncaught Error: Call to undefined function uk_datetime() in /home/customer/www/cornerstone-it.co.uk/public_html/admin/ticket.php:145
+Stack trace:
+#0 {main}
+  thrown in /home/customer/www/cornerstone-it.co.uk/public_html/admin/ticket.php on line 145
+[07-Jan-2026 18:07:15 Europe/London] PHP Fatal error:  Uncaught Error: Call to undefined function uk_datetime() in /home/customer/www/cornerstone-it.co.uk/public_html/admin/ticket.php:144
+Stack trace:
+#0 {main}
+  thrown in /home/customer/www/cornerstone-it.co.uk/public_html/admin/ticket.php on line 144
+[07-Jan-2026 18:07:16 Europe/London] PHP Fatal error:  Uncaught Error: Call to undefined function uk_datetime() in /home/customer/www/cornerstone-it.co.uk/public_html/admin/ticket.php:144
+Stack trace:
+#0 {main}
+  thrown in /home/customer/www/cornerstone-it.co.uk/public_html/admin/ticket.php on line 144
+[07-Jan-2026 18:07:17 Europe/London] PHP Fatal error:  Uncaught Error: Call to undefined function uk_datetime() in /home/customer/www/cornerstone-it.co.uk/public_html/admin/ticket.php:144
+Stack trace:
+#0 {main}
+  thrown in /home/customer/www/cornerstone-it.co.uk/public_html/admin/ticket.php on line 144
+[07-Jan-2026 18:07:17 Europe/London] PHP Fatal error:  Uncaught Error: Call to undefined function uk_datetime() in /home/customer/www/cornerstone-it.co.uk/public_html/admin/ticket.php:144
+Stack trace:
+#0 {main}
+  thrown in /home/customer/www/cornerstone-it.co.uk/public_html/admin/ticket.php on line 144
+[07-Jan-2026 18:07:17 Europe/London] PHP Fatal error:  Uncaught Error: Call to undefined function uk_datetime() in /home/customer/www/cornerstone-it.co.uk/public_html/admin/ticket.php:144
+Stack trace:
+#0 {main}
+  thrown in /home/customer/www/cornerstone-it.co.uk/public_html/admin/ticket.php on line 144
+[07-Jan-2026 18:07:19 Europe/London] PHP Fatal error:  Uncaught Error: Call to undefined function uk_datetime() in /home/customer/www/cornerstone-it.co.uk/public_html/admin/ticket.php:144
+Stack trace:
+#0 {main}
+  thrown in /home/customer/www/cornerstone-it.co.uk/public_html/admin/ticket.php on line 144
+[07-Jan-2026 18:07:24 Europe/London] PHP Fatal error:  Uncaught Error: Call to undefined function uk_datetime() in /home/customer/www/cornerstone-it.co.uk/public_html/admin/ticket.php:144
+Stack trace:
+#0 {main}
+  thrown in /home/customer/www/cornerstone-it.co.uk/public_html/admin/ticket.php on line 144
+[07-Jan-2026 18:07:55 Europe/London] PHP Fatal error:  Uncaught Error: Call to undefined function uk_datetime() in /home/customer/www/cornerstone-it.co.uk/public_html/admin/ticket.php:144
+Stack trace:
+#0 {main}
+  thrown in /home/customer/www/cornerstone-it.co.uk/public_html/admin/ticket.php on line 144
+[07-Jan-2026 18:09:30 Europe/London] PHP Fatal error:  Uncaught Error: Call to undefined function uk_datetime() in /home/customer/www/cornerstone-it.co.uk/public_html/admin/ticket.php:144
+Stack trace:
+#0 {main}
+  thrown in /home/customer/www/cornerstone-it.co.uk/public_html/admin/ticket.php on line 144
+[07-Jan-2026 18:09:47 Europe/London] PHP Fatal error:  Uncaught Error: Call to undefined function uk_datetime() in /home/customer/www/cornerstone-it.co.uk/public_html/admin/ticket.php:144
+Stack trace:
+#0 {main}
+  thrown in /home/customer/www/cornerstone-it.co.uk/public_html/admin/ticket.php on line 144
+[07-Jan-2026 19:09:21 Europe/London] PHP Fatal error:  Uncaught Error: Call to undefined function uk_datetime() in /home/customer/www/cornerstone-it.co.uk/public_html/admin/ticket.php:144
+Stack trace:
+#0 {main}
+  thrown in /home/customer/www/cornerstone-it.co.uk/public_html/admin/ticket.php on line 144

@@ -1,0 +1,13 @@
+# Admin folder hardening 
+
+Options -Indexes
+
+# Only allow PHP files to run
+<FilesMatch "\.(php)$">
+  Require all granted
+</FilesMatch>
+
+# Block everything else from being accessed directly (optional but recommended)
+<FilesMatch "\.(phar|phtml|cgi|pl|py|sh|ini|log|sqlite|db|bak|swp)$">
+  Require all denied
+</FilesMatch>
